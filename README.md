@@ -1,2 +1,3 @@
 # Alura_store
-Alura store challenge
+Solución para el reto de Alura Store.
+Es un archivo ipynb (jupiter notebook) sin incluir el ejercicio extra.
